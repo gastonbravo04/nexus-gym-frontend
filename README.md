@@ -1,22 +1,23 @@
 # NexusGym-frontend
-Aplicación móvil en React Native para socios del gimnasio.
-# Problema
-Los socios pierden sus rutinas físicas (papel) y no tienen un método ágil para validar su ingreso al gimnasio, lo que genera demoras en la recepción.
+React Native mobile application for gym members.
 
-# Solución
-Una App móvil que centraliza la experiencia del usuario:
+# Problem
+Members lose their paper workout plans and lack an efficient method for validating their gym entry, causing delays at check-in.
 
-Escaneo QR: Validación instantánea del estado de la cuota para acceso.
+# Solution
+A mobile app that centralizes the user experience:
 
-Rutinas Digitales: Visualización de ejercicios y registro de progresos.
+QR Scan: Instant validation of membership status for access.
 
-Módulo de Nutrición: Consejos y tips de salud en tiempo real.
+Digital Workout Plans: View exercises and track progress.
 
-# Stack Tecnológico
+Nutrition Module: Real-time health tips and advice.
+
+# Technology Stack
 Framework: React Native (Expo).
 
-Navegación: React Navigation.
+Navigation: React Navigation.
 
-Cliente API: Axios (para conectar con el backend en Spring Boot).
+API Client: Axios (to connect to the Spring Boot backend).
 
-Escáner: Expo Barcode Scanner.
+Scanner: Expo Barcode Scanner.
